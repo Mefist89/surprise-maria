@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150">
+  <title>Серебристо-серый Mercedes-Benz</title>
+  <defs>
+    <linearGradient id="silver" x2="0" y2="1">
+      <stop stop-color="#f6f7fb"/><stop offset=".12" stop-color="#888e96"/>
+      <stop offset=".36" stop-color="#dde0e2"/><stop offset=".49" stop-color="#989da5"/>
+      <stop offset=".56" stop-color="#e4e6e6"/><stop offset=".59" stop-color="#a1a6ab"/>
+      <stop offset=".85" stop-color="#565e68"/><stop offset=".94" stop-color="#93989c"/>
+      <stop offset="1" stop-color="#373e49"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#131c26"/><stop offset=".65" stop-color="#354554"/><stop offset="1" stop-color="#1a2533"/>
+    </linearGradient>
+    <linearGradient id="chrome" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset=".48" stop-color="#c8d4e0"/><stop offset=".54" stop-color="#53616f"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <radialGradient id="shade"><stop stop-opacity=".52"/><stop offset="1" stop-opacity="0"/></radialGradient>
+    <g id="handle">
+      <rect width="25" height="5" rx="2.5" fill="#434b51"/>
+      <rect x="1" width="23" height="3" rx="1.5" fill="url(#chrome)"/>
+    </g>
+  </defs>
+  <ellipse cx="239" cy="141" rx="238" ry="9" fill="url(#shade)"/>
+  <path fill="#121822" d="M31 85H445V119H31Z"/>
+  <path fill="url(#silver)" stroke="#3a414b" stroke-width="2" d="M11 91L14 66Q13 59 23 58L76 51C111 36 145 12 192 10L233 10C274 11 300 31 338 54L401 61Q441 66 458 80L466 90L464 100L471 112L468 119L420 123C429 62 339 60 346 123L129 123C138 60 48 60 55 121L18 116L7 107L6 96Z"/>
+  <path fill="url(#glass)" stroke="url(#chrome)" stroke-width="3" d="M96 54Q139 19 189 16L231 16Q267 17 319 55Q219 59 96 54Z"/>
+  <path fill="#abc3d1" opacity=".25" d="M123 48Q157 20 212 18L171 54L115 52ZM241 19Q258 19 273 29L244 55H211Z"/>
+  <path stroke="#101923" stroke-width="9" d="M211 16L208 56"/>
+  <path fill="none" stroke="#242d39" stroke-width="3" d="M139 31L157 55M277 24Q305 36 338 54"/>
+  <path fill="none" stroke="#39434a" stroke-width="1.5" d="M139 56Q129 73 137 89L158 115H300Q318 91 309 57M208 57Q203 93 210 115M17 66L90 58M335 59L430 72"/>
+  <path fill="none" stroke="#ecf1f2" stroke-width="2" d="M125 77L354 81M142 111L328 104M46 63L104 56"/>
+  <path fill="#202831" d="M129 117L345 115L344 123H130ZM420 116L466 111L470 119L421 123ZM8 103L54 111V122L18 117Z"/>
+  <path stroke="url(#chrome)" stroke-width="3" d="M133 119H343M422 119L467 115"/>
+  <use href="#handle" x="147" y="66"/><use href="#handle" x="219" y="67"/>
+  <path d="M306 60L285 59L278 54Q277 42 296 45L302 49Z" fill="url(#silver)" stroke="#28313b" stroke-width="2"/>
+  <path fill="#9d0c28" d="M13 68L63 70L48 82L11 81Z"/>
+  <path fill="none" stroke="#ff544c" stroke-width="4" d="M14 73L50 74L43 78H14"/>
+  <path fill="#222d3a" d="M410 74L455 79L463 94L427 89Z"/>
+  <path fill="#fff7d8" d="M418 77L453 81L457 88L431 85Z"/>
+  <path stroke="#fff" stroke-width="2.5" fill="none" d="M418 81L428 88L458 92"/>
+  <path fill="#1a222c" d="M426 99L464 97L466 109L432 112Z"/>
+  <path stroke="#b3bcc3" stroke-width="2" d="M435 104L463 102M437 108L464 106"/>
+  <path fill="none" stroke="#222c36" stroke-width="2" d="M430 67V61M430 50V56L425 59M430 56L435 59"/>
+  <circle cx="430" cy="56" r="6.5" stroke="#222c36" stroke-width="2" fill="none"/>
+</svg>

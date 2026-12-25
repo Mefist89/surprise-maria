@@ -1,0 +1,205 @@
+.gift {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: radial-gradient(ellipse at 50% 43%, #23534f, #0a282c 55%, #041419);
+  transition: opacity 850ms 1.15s, visibility 0s 2s;
+}
+
+.gift::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../img/stars.svg") center / 475px 390px;
+  animation: glimmer 4s ease-in-out infinite alternate;
+}
+
+@keyframes glimmer {
+  to { opacity: .55; }
+}
+
+/* Only opening the envelope starts the scene, even without JavaScript. */
+#scene { display: none; }
+.gift[open] + #scene { display: contents; }
+
+.invitation::-webkit-details-marker { display: none; }
+
+.invitation {
+  display: block;
+  text-align: center;
+  list-style: none;
+  isolation: isolate;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(75vw, 59vh, 450px);
+  width: min(75vw, 59dvh, 450px);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #ffebc9;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .35s;
+}
+
+.invitation:focus-visible {
+  outline: 2px solid #ffebc9;
+  outline-offset: 10px;
+}
+
+.invitation::before,
+.invitation::after {
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  width: 58%;
+  aspect-ratio: 4 / 5;
+  background: url("../img/sprig.svg") center / contain no-repeat;
+  transition: opacity .55s;
+}
+
+.invitation::before {
+  top: -41%;
+  left: -20%;
+}
+
+.invitation::after {
+  bottom: -31%;
+  right: -21%;
+  transform: rotate(176deg);
+  z-index: -1;
+}
+
+.envelope {
+  display: block;
+  position: relative;
+  aspect-ratio: 1.58;
+  border-radius: 1.4% / 2%;
+  background: #cd887a;
+  box-shadow: 0 22px 45px #00141780, 0 4px 8px #00141745;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.pocket, .flap, .flap::before, .pocket::before, .pocket::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.pocket {
+  background: linear-gradient(105deg, #ffe7d7, #f5bcaf);
+  clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+  overflow: hidden;
+}
+
+.pocket::before {
+  background: linear-gradient(#f5c7b8, #fff0e1);
+  clip-path: polygon(0 100%, 50% 41%, 100% 100%);
+}
+
+.pocket::after {
+  border: 1px solid #b4804a80;
+  inset: 4% 2.5%;
+}
+
+.flap {
+  transform-origin: top;
+  filter: drop-shadow(0 3px 3px #8f493952);
+  transition: transform .85s ease-in-out, z-index 0s .425s;
+  z-index: 2;
+}
+
+.flap::before {
+  background: linear-gradient(175deg, #fff6e7, #f8cdbd 58%);
+  clip-path: polygon(0 0, 100% 0, 52% 58%, 50% 59%, 48% 58%);
+}
+
+.seal {
+  position: absolute;
+  width: 17%;
+  aspect-ratio: 1;
+  left: 41.5%;
+  top: 41%;
+  display: grid;
+  place-items: center;
+  color: #ffddaf;
+  font-size: min(7vw, 5.5vh, 42px);
+  text-shadow: 0 2px 2px #81132d;
+  border-radius: 48% 52% 50% 46%;
+  background: radial-gradient(at 35% 22%, #eb6780, #ab193d 68%, #821631);
+  box-shadow: inset 1px 2px 3px #ffaf99, inset -2px -2px 4px #74112e, 0 3px 4px #67041f45;
+  transition: opacity .22s, transform .22s;
+}
+
+.seal::before {
+  content: "";
+  position: absolute;
+  inset: 9%;
+  border-radius: 50%;
+  border: 1px solid #ffc092;
+  box-shadow: 0 1px 3px #871634;
+}
+
+.dedication {
+  position: absolute;
+  inset: 72% 0 auto;
+  color: #762f3a;
+  font-size: min(5.6vw, 4.4vh, 34px);
+  font-style: italic;
+}
+
+.hint {
+  position: absolute;
+  top: 138%;
+  left: 0;
+  width: 100%;
+  font: 500 clamp(15px, 2vw, 18px) Georgia, serif;
+  letter-spacing: .04em;
+  text-shadow: 0 1px 4px #00141a;
+  transition: opacity .3s;
+}
+
+.note {
+  position: absolute;
+  inset: 5%;
+  padding-top: 5%;
+  border-radius: 2%;
+  background: #fffbf3;
+  outline: 1px solid #d9ac70;
+  outline-offset: -7px;
+  font-size: min(7vw, 5.5vh, 40px);
+  color: #ba2444;
+  transition: transform .75s .55s;
+}
+
+@media (hover: hover) {
+  .gift:not([open]) .invitation:hover { transform: translate(-50%, calc(-50% - 5px)); }
+}
+
+.gift[open] {
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.gift[open] .invitation { cursor: default; opacity: 1; }
+.gift[open] .invitation::before,
+.gift[open] .invitation::after,
+.gift[open] .invitation .hint { opacity: 0; }
+.gift[open] .invitation .seal { opacity: 0; transform: scale(1.2); }
+.gift[open] .invitation .flap { transform: rotateX(180deg); z-index: 0; }
+.gift[open] .invitation .note { transform: translateY(-40%); z-index: 1; }
+.gift[open] .invitation .pocket,
+.gift[open] .invitation .dedication { z-index: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .gift::before { animation: none; }
+  .gift, .gift *, .invitation::before, .invitation::after { transition: none; }
+}
+
+@media (max-aspect-ratio: 4/5) {
+  .invitation::before { left: -13%; }
+  .invitation::after { right: -12%; }
+}

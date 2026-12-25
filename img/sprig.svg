@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300">
+ <defs>
+  <linearGradient id="green" x2=".9" y2=".8"><stop stop-color="#b1cd9a"/><stop offset="1" stop-color="#377c6a"/></linearGradient>
+  <linearGradient id="silk" x2="0" y2="1"><stop stop-color="#fff9df"/><stop offset=".65" stop-color="#ffdad3"/><stop offset="1" stop-color="#d98885"/></linearGradient>
+  <g id="leaf">
+   <path d="M0 0Q-30 -32 0 -70Q26 -36 0 0" fill="url(#green)"/>
+   <path d="M0 0Q-5 -32 0 -64" stroke="#e5d399" fill="none" stroke-width=".8"/>
+  </g>
+  <path id="petal" d="M0 1C-30 -24 -15 -46 0 -39C18 -44 24 -19 0 1" fill="url(#silk)" stroke="#ba7562" stroke-width=".45"/>
+  <g id="bloom">
+   <use href="#petal"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/>
+   <use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/>
+   <circle r="8" fill="#d48646"/><circle r="7" stroke="#ffdf8b" stroke-width="5" stroke-dasharray="2 2.4" fill="none"/>
+   <circle r="4" fill="#ffce77"/>
+  </g>
+ </defs>
+ <g fill="none" stroke="#c2b684" stroke-width="2">
+  <path d="M167 293Q-18 69 224 31M106 217Q7 190 18 97M127 268Q29 199 36 66M97 153Q23 83 109 15"/>
+  <path d="M128 258Q55 201 9 242M98 148Q109 73 192 72M65 184Q9 175 9 138"/>
+ </g>
+ <use href="#leaf" transform="translate(91 151) rotate(-35)"/>
+ <use href="#leaf" transform="translate(70 74) rotate(10) scale(.75)"/>
+ <use href="#leaf" transform="translate(124 68) rotate(3) scale(.94)"/>
+ <use href="#leaf" transform="translate(152 53) rotate(49) scale(.9)"/>
+ <use href="#leaf" transform="translate(154 82) rotate(83)"/>
+ <use href="#leaf" transform="translate(59 181) rotate(-21)"/>
+ <use href="#leaf" transform="translate(72 201) rotate(-67)"/>
+ <use href="#leaf" transform="translate(81 232) rotate(-105)"/>
+ <use href="#leaf" transform="translate(108 250) rotate(-133) scale(.9)"/>
+ <g fill="#ffe5a3">
+  <circle cx="109" cy="15" r="4"/><circle cx="224" cy="31" r="4"/><circle cx="36" cy="66" r="4"/>
+  <circle cx="18" cy="97" r="5"/><circle cx="9" cy="138" r="3"/><circle cx="9" cy="242" r="4"/>
+ </g>
+ <use href="#bloom" transform="translate(86 100) rotate(16)"/>
+ <use href="#bloom" transform="translate(156 66) rotate(-20) scale(.66)"/>
+ <use href="#bloom" transform="translate(45 189) rotate(30) scale(.58)"/>
+</svg>

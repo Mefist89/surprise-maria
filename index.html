@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/main.css?v=15">
+    <link rel="stylesheet" href="css/gift.css?v=3">
+    <link rel="icon" href="img/heart.svg" type="image/svg+xml">
+    <title>Доброе утро!</title>
+    
+</head>
+
+<body>
+    <div class="touch-hearts" aria-hidden="true"></div>
+    <details class="gift">
+      <summary class="invitation" aria-label="Для тебя, с теплом… Открыть конверт с музыкой">
+        <span class="envelope">
+          <span class="note" aria-hidden="true">♥</span>
+          <span class="pocket"></span>
+          <span class="flap"><span class="seal" aria-hidden="true">♥</span></span>
+          <span class="dedication">Для тебя, с теплом…</span>
+        </span>
+        <span class="hint">Нажми, чтобы открыть</span>
+      </summary>
+    </details>
+
+    <main id="scene">
+    <div class="night"></div>
+
+    <div class="lovebirds" aria-hidden="true">
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <linearGradient id="blue-plumage" x2=".2" y2="1">
+            <stop stop-color="#dbfaff"/><stop offset=".48" stop-color="#95d0f6"/><stop offset="1" stop-color="#5d97d4"/>
+          </linearGradient>
+          <linearGradient id="pink-plumage" x2=".2" y2="1">
+            <stop stop-color="#fff0ee"/><stop offset=".48" stop-color="#ffb6ca"/><stop offset="1" stop-color="#e6789b"/>
+          </linearGradient>
+          <linearGradient id="breast" x2=".2" y2="1">
+            <stop stop-color="#fffffb"/><stop offset="1" stop-color="#fff0db"/>
+          </linearGradient>
+          <g id="feathers" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+            <path d="M97 80Q79 57 31 26Q20 22 24 37L30 50Q17 47 22 60L34 73Q21 76 36 87Q69 104 97 80Z"/>
+            <path d="M28 43Q42 63 71 73M26 64Q42 80 66 81M36 84Q51 90 65 88" fill="none"/>
+            <path d="M57 56Q83 58 91 78Q67 80 57 56" fill="white" opacity=".34" stroke="none"/>
+          </g>
+          <g id="songbird">
+            <!-- A forked tail and a rounded breast -->
+            <path d="M56 71Q25 78 5 96Q1 103 14 102L31 98Q15 114 27 115Q44 110 66 89" stroke="currentColor" stroke-width="2"/>
+            <path d="M13 98L51 82M29 109L55 88" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M34 77Q55 74 74 50Q88 32 103 31L93 21Q105 20 114 29Q114 23 108 18Q125 20 128 33Q146 40 145 63C148 97 111 113 80 106Q48 102 34 77Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M62 98C98 107 94 64 119 64Q134 60 144 65C144 96 108 113 78 104Z" fill="url(#breast)"/>
+            <path d="M76 60L83 65L89 59M84 72L90 76L96 70M96 49L101 52L106 47" fill="none" stroke="white" stroke-width="3" opacity=".62" stroke-linecap="round"/>
+            <ellipse cx="114" cy="72" rx="10" ry="5.5" fill="#fa999f" opacity=".74"/>
+            <circle cx="124" cy="54" r="9" fill="#fff"/>
+            <circle cx="125" cy="54" r="7.8" fill="#302335"/>
+            <circle cx="127" cy="51" r="3.1" fill="white"/>
+            <circle cx="122" cy="57" r="1.5" fill="white"/>
+            <path d="M142 59Q148 54 160 64L143 66Z" fill="#ffc451" stroke="#ae6032" stroke-width="1"/>
+            <path d="M143 65L160 64Q150 71 143 70Z" fill="#e48338" stroke="#ae6032" stroke-width="1"/>
+          </g>
+        </defs>
+      </svg>
+      <svg class="bird bird--blue" viewBox="0 0 160 128">
+        <use class="far-wing" href="#feathers"/>
+        <use href="#songbird"/>
+        <use class="near-wing" href="#feathers"/>
+      </svg>
+      <svg class="bird bird--pink" viewBox="0 0 160 128">
+        <use class="far-wing" href="#feathers"/>
+        <use href="#songbird"/>
+        <use class="near-wing" href="#feathers"/>
+      </svg>
+      <span class="kiss"></span>
+    </div>
+
+    <div class="message-container">
+      <span>Доброе утро!</span>
+      <span>Тебе я желаю</span>
+      <span>И мысленно крепко тебя обнимаю</span>
+      <span>Дня, такого же прекрасного, как ты,</span>
+      <span>И улыбок, таких же тёплых, как твоя…</span>
+      <span>Пусть сегодня сбудутся твои мечты!</span>
+    </div>
+
+    <div class="flowers">
+      <div class="flower flower--1">
+        <div class="flower__leafs flower__leafs--1">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle">
+            <div class="heart-container" aria-hidden="true">
+              <div class="heart"></div>
+            </div>
+          </div>
+  
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+  
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+          <div class="flower__line__leaf flower__line__leaf--5"></div>
+          <div class="flower__line__leaf flower__line__leaf--6"></div>
+        </div>
+      </div>
+  
+      <div class="flower flower--2">
+        <div class="flower__leafs flower__leafs--2">
+          <div class="perch" aria-hidden="true">
+            <svg class="bird bird--pink" viewBox="0 0 160 128">
+              <use class="far-wing" href="#feathers"/>
+              <use href="#songbird"/>
+              <use class="near-wing" href="#feathers"/>
+            </svg>
+          </div>
+          <div class="butterfly" aria-hidden="true">
+            <div class="flight">
+              <div class="wings"><i></i></div>
+            </div>
+          </div>
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+  
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+  
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+  
+      <div class="flower flower--3">
+        <div class="flower__leafs flower__leafs--3">
+          <div class="perch" aria-hidden="true">
+            <svg class="bird bird--blue" viewBox="0 0 160 128">
+              <use class="far-wing" href="#feathers"/>
+              <use href="#songbird"/>
+              <use class="near-wing" href="#feathers"/>
+            </svg>
+          </div>
+          <div class="butterfly" aria-hidden="true">
+            <div class="flight">
+              <div class="wings"><i></i></div>
+            </div>
+          </div>
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+  
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+  
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:4.8s">
+        <div class="flower__g-long">
+          <div class="flower__g-long__top"></div>
+          <div class="flower__g-long__bottom"></div>
+        </div>
+      </div>
+  
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--1">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+        </div>
+      </div>
+  
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--2">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:9.6s">
+        <div class="flower__g-right flower__g-right--1">
+          <div class="leaf"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:11.2s">
+        <div class="flower__g-right flower__g-right--2">
+          <div class="leaf"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:11.2s">
+        <div class="flower__g-front">
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--1">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--2">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--3">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--4">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--5">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--6">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--7">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--8">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__line"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:12.8s">
+        <div class="flower__g-fr">
+          <div class="leaf"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--1"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--2"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--3"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--4"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--5"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--6"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--7"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--8"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--0">
+        <div class="grow-ans" style="--d:12s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:8.8s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:13.6s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:14.4s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--1">
+        <div class="grow-ans" style="--d:14.4s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:15.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:16s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:16.8s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--2">
+        <div class="grow-ans" style="--d:16s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:16.8s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:17.6s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:18.4s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--3">
+        <div class="grow-ans" style="--d:16s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:16.8s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:12s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:14.4s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--4">
+        <div class="grow-ans" style="--d:16s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:16.8s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:12s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:14.4s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--5">
+        <div class="grow-ans" style="--d:16s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:16.8s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:12s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:14.4s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--6">
+        <div class="grow-ans" style="--d:16.8s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:17.6s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:18.4s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:19.2s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--7">
+        <div class="grow-ans" style="--d:12s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:12.8s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:14s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:14.4s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+    </div> 
+    
+    <div class="petals" aria-hidden="true"></div>
+    <div class="drive" aria-hidden="true">
+      <div class="mercedes">
+        <span class="wheel rear"></span>
+        <span class="wheel front"></span>
+      </div>
+    </div>
+
+    <audio controls preload="auto" class="music">
+      <source src='music/music.mp3' type="audio/mpeg">
+    </audio>
+    </main>
+    <script src="main.js?v=7"></script>
+  </body>
+</html>
